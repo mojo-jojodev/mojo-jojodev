@@ -6,7 +6,7 @@
 
 I turn curious ideas into real-world software — with thoughtful design, practical engineering, and the occasional staring contest with a stubborn bug.
 
-[🌐 Oomph Labs](https://oomphlabs.tech) · [🧸 FUNZILLA & PLAY WAVE](https://funzilla-playwave-store.pages.dev)
+[🌐 Oomph Labs](https://oomphlabs.tech)
 
 </div>
 
