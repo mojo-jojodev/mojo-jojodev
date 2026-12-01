@@ -34,9 +34,7 @@ A few products and experiments from my workbench:
 | **[HuntMind](https://oomphlabs.tech/products/huntmind.html)** | An AI-assisted security research companion for organising authorised scopes, prioritising leads, shaping hypotheses, and keeping evidence and human judgement in the loop. |
 | **[CoinPilot](https://oomphlabs.tech/products/coinpilot.html)** | A research-first crypto workspace for evaluating strategies, checking risk, and testing ideas in simulation — not blindly firing off live trades. |
 | **[KhataKaptain](https://oomphlabs.tech/products/khata-kaptain.html)** | An India-first digital finance desk for small businesses and manufacturers, built around dependable double-entry accounting and clearer financial operations. |
-| **Abillity Billing Automation** | Turns Go-Live Report spreadsheets into review-ready Abillity billing imports, with validation rules, staged data versions, and fewer opportunities for spreadsheet chaos. |
 | **Autonomous Bounty Swarm** | An offline-first bug-bounty research toolkit with strict scope checks and dry-run reconnaissance planning. Authorisation comes first; live reconnaissance stays switched off in this phase. |
-| **[FUNZILLA × PLAY WAVE](https://funzilla-playwave-store.pages.dev)** | A manufacturer-focused digital storefront for two toy brands, bringing product catalogues, brand storytelling, product galleries, and trade enquiries together. |
 
 *Some projects are live, some are actively evolving, and some are still on the workbench. I prefer showing the honest state of a build over pretending every idea is magically finished.*
 
